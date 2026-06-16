@@ -25,9 +25,20 @@ add_executable(test_black_scholes
 
 target_link_libraries(test_black_scholes PRIVATE gridforge_core)
 
+add_executable(test_fd_solver
+    tests/test_fd_solver.cpp
+)
+
+target_link_libraries(test_fd_solver PRIVATE gridforge_core)
+
 enable_testing()
 
 add_test(
     NAME black_scholes_tests
     COMMAND test_black_scholes
+)
+
+add_test(
+    NAME finite_difference_tests
+    COMMAND test_fd_solver
 )

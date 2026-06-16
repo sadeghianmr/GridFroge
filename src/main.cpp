@@ -1,5 +1,4 @@
 #include "option.hpp"
-#include "black_scholes.hpp"
 #include "fd_solver.hpp"
 
 #include <iomanip>
@@ -45,6 +44,7 @@ int main() {
     cout << "Analytical Price: " << result.analytical_price << endl;
     cout << "Numerical Price: " << result.numerical_price << endl;
     cout << "Absolute Error: " << result.absolute_error << endl;
+    cout << "Runtime: " << result.runtime_seconds << " seconds" << endl;
 
     return 0;
 }
